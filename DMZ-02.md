@@ -1,14 +1,4 @@
 <details>
-<summary> VLAN WIFI </summary>
-
-### WIFI
-```
-config
-```
-
-</details>
-
-<details>
 <summary> VLAN DB_EXTRA </summary>
 
 ### DB_EXTRA
@@ -21,7 +11,7 @@ config
 <details>
 <summary> VLAN IT </summary>
 
-### SW-
+### SW-05
 ```
 config
 ```
