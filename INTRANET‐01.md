@@ -1,6 +1,11 @@
 <details>
 <summary> VLAN MEDECIN </summary>
 
+### SW
+```
+config
+```
+
 ### MED-01
 ```
 config
@@ -18,6 +23,11 @@ config
 
 <details>
 <summary> VLAN SECRETARIAT </summary>
+
+### SW
+```
+config
+```
 
 ### SEC-01
 ```
