@@ -5,13 +5,10 @@
 ### Rapport Du Projet
 
 1. [Introduction](https://github.com/a-kalin0/Projet-Secu/wiki/Introduction)
-6. [Analyse des besoins du client](https://github.com/a-kalin0/Projet-Secu/wiki/Besoins)
-7. [Solution imaginée](https://github.com/a-kalin0/Projet-Secu/wiki/Solution)
-8. [Méthodologie de travail](https://github.com/a-kalin0/Projet-Secu/wiki/Méthodologie)
-9. [Fichiers de configuration](https://github.com/a-kalin0/Projet-Secu/wiki/Config)
-10. [Limites du projet](https://github.com/a-kalin0/Projet-Secu/wiki/Limites)
-11. [Améliorations possibles](https://github.com/a-kalin0/Projet-Secu/wiki/Améliorations)
-12. [Conclusion](https://github.com/a-kalin0/Projet-Secu/wiki/Conclusion) 
+2. [Analyse](https://github.com/a-kalin0/Projet-Secu/wiki/Analyse)
+3. [Limites du projet](https://github.com/a-kalin0/Projet-Secu/wiki/Limites)
+4. [Améliorations possibles](https://github.com/a-kalin0/Projet-Secu/wiki/Améliorations)
+5. [Conclusion](https://github.com/a-kalin0/Projet-Secu/wiki/Conclusion) 
 
 ### Configs Projet-Sécu
 
