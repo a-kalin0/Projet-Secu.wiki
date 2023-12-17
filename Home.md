@@ -2,7 +2,7 @@
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114411228/1f9f5972-b7a7-43dc-8357-c70f3bec569f)
 
 
-## Sécurité des Réseaux : Rapport de Projet - Groupe 007 - Année académique 2023/2024
+# Sécurité des Réseaux : Rapport de Projet - Groupe 007 - Année académique 2023/2024
 
 
 Bonjour Monsieur et Madame ! 
