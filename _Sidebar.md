@@ -1,14 +1,10 @@
 ### Home 
 
-1. [Introduction](https://github.com/a-kalin0/Projet-Secu/wiki/home)
+1. [Accueil](https://github.com/a-kalin0/Projet-Secu/wiki/home)
 
 ### Rapport Du Projet
 
-1. [Cahier des charges](https://github.com/a-kalin0/Projet-Secu/wiki/Cahier)
-2. [Sujet du projet](https://github.com/a-kalin0/Projet-Secu/wiki/Sujet)
-3. [Date de soumission](https://github.com/a-kalin0/Projet-Secu/wiki/Soumission)
-4. [Date de présentation](https://github.com/a-kalin0/Projet-Secu/wiki/Présentation)
-5. [Membres du projet](https://github.com/a-kalin0/Projet-Secu/wiki/Membres)
+1. [Introduction](https://github.com/a-kalin0/Projet-Secu/wiki/home)
 6. [Analyse des besoins du client](https://github.com/a-kalin0/Projet-Secu/wiki/Besoins)
 7. [Solution imaginée](https://github.com/a-kalin0/Projet-Secu/wiki/Solution)
 8. [Méthodologie de travail](https://github.com/a-kalin0/Projet-Secu/wiki/Méthodologie)
