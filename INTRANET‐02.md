@@ -17,7 +17,12 @@ config
 ```
 config
 ```
-### FW-INTRA-02
+
+</details>
+
+<details>
+<summary> FW-INTRA-02 </summary>
+
 ```
 config
 ```
