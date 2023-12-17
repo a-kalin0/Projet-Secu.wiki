@@ -1,1 +1,1 @@
-Le but du projet est de concevoir et implémenter une infrastructure virtuelle de la société MediTech Belgica qui doit offrir performance, flexibilité, évolutivité et sécurité.
+r
