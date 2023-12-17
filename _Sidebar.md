@@ -1,8 +1,8 @@
-### Home 
+### Projet Sécurité des Réseaux
 
 1. [Accueil](https://github.com/a-kalin0/Projet-Secu/wiki/home)
 
-### Rapport Du Projet
+### Rapport
 
 1. [Introduction](https://github.com/a-kalin0/Projet-Secu/wiki/Introduction)
 2. [Analyse](https://github.com/a-kalin0/Projet-Secu/wiki/Analyse)
