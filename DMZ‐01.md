@@ -9,14 +9,15 @@ config
 ```
 config
 ```
-### WIFI
+</details>
+
+<details>
+<summary> VLAN WIFI_GUEST </summary>
+
 ```
 config
 ```
-### MAIL SERVER
-```
-config
-```
+
 </details>
 
 <details>
