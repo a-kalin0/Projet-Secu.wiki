@@ -10,7 +10,7 @@
 4. [Améliorations possibles](https://github.com/a-kalin0/Projet-Secu/wiki/Améliorations)
 5. [Conclusion](https://github.com/a-kalin0/Projet-Secu/wiki/Conclusion) 
 
-### Configs Projet-Sécu
+### Configuration des machines
 1. [Zone-Internet](https://github.com/a-kalin0/Projet-Secu/wiki/ZONE-INTERNET)
 2. [Intranet-01](https://github.com/a-kalin0/Projet-Secu/wiki/INTRANET‐01)
 3. [Intranet-02](https://github.com/a-kalin0/Projet-Secu/wiki/INTRANET‐02)
