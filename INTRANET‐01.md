@@ -1,7 +1,7 @@
 <details>
 <summary> VLAN MEDECIN </summary>
 
-### SW?
+### SW-03
 ```
 config
 ```
@@ -23,7 +23,7 @@ config
 <details>
 <summary> VLAN SECRETARIAT </summary>
 
-### SW?
+### SW-04
 ```
 config
 ```
