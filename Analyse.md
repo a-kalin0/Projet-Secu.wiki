@@ -41,3 +41,11 @@ Le VLAN WIFI_GUEST est isolé pour fournir un accès Internet aux invités sans 
 - VLAN Server et DB Extra - Redondance et Sécurité :
 
 Les VLANs SERVER_EXTRA et DB_EXTRA sont des mesures proactives pour la redondance et la sécurité. Ces réseaux supplémentaires offrent une flexibilité pour des services étendus et assurent que les systèmes critiques restent opérationnels même en cas de défaillance.
+
+### Méthodologie de travail 
+
+Étant donné que ce quadri a été très chargé en termes de projets (5) sans parler de la recherche de stage et la préparation de nos TFE, nous avons pris du retard dans la réalisation du projet.
+
+Nous avons commencé par réfléchir à toute notre logique en termes de topologie du réseau tous ensemble à l’ephec la semaine qui précède la remise. Ensuite, nous avons configuré le réseau sur la VM dédié au projet dans gns3 en 1 weekend en tâchant de nous répartir les tâches. 
+
+De plus, comme la vm ne nous permet pas de tous travailler dessus simultanément, une fois les tâches réparties nous avons travaillé dessus à tour de rôle.
