@@ -1,7 +1,7 @@
 <details>
 <summary> VLAN DB_EXTRA </summary>
 
-### SW?
+### SW-06
 ```
 config
 ```
