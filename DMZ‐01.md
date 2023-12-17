@@ -20,14 +20,8 @@ config
 </details>
 
 <details>
-<summary> VLAN IT </summary>
+<summary> FW-DMZ-01 </summary>
 
-### SW-
-```
-config
-```
-
-### FIREWALL- 
 ```
 config
 ```
