@@ -16,7 +16,6 @@ Le but du projet est de concevoir et implémenter une infrastructure virtuelle d
 
 ### Membres du projet
 
-GROUPE 007 : 
 - IV Anthony 3TL2
 - KALINOWSKA Arthur 3TL2
 - KINNEN Olivia 3TL1
