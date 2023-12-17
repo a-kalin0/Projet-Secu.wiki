@@ -7,7 +7,7 @@
 
 Bonjour Monsieur et Madame ! 
 
-Bienvenue sur notre wiki où vous pourrez trouver le contenu de notre rapport et le contenu de nos configurations du projet de sécurité des réseaux.
+Bienvenue sur notre wiki où vous pourrez trouver le contenu de notre rapport et de nos configurations du projet de sécurité des réseaux.
 
 Bien à vous, 
 
