@@ -11,7 +11,7 @@
 5. [Conclusion](https://github.com/a-kalin0/Projet-Secu/wiki/Conclusion) 
 
 ### Configs Projet-Sécu
-1. [Zone-Internet](https://github.com/a-kalin0/Projet-Secu/wiki/Zone-Internet)
+1. [Zone-Internet](https://github.com/a-kalin0/Projet-Secu/wiki/ZONE-INTERNET)
 2. [Intranet-01](https://github.com/a-kalin0/Projet-Secu/wiki/INTRANET‐01)
 3. [Intranet-02](https://github.com/a-kalin0/Projet-Secu/wiki/INTRANET‐02)
 4. [DMZ-01](https://github.com/a-kalin0/Projet-Secu/wiki/DMZ‐01)
