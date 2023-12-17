@@ -1,8 +1,6 @@
 <details>
 <summary> VLAN SERVER_INTRA </summary>
 
-### Switch 03
-
 ### AD
 ```
 config
@@ -21,19 +19,3 @@ config
 ```
 
 </details>
-
-<details>
-<summary> VLAN IT </summary>
-
-### SW-
-```
-config
-```
-
-### FIREWALL- 
-```
-config
-```
-
-</details>
-
