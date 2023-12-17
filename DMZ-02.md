@@ -9,13 +9,8 @@ config
 </details>
 
 <details>
-<summary> VLAN IT </summary>
+<summary> FW-DMZ-02 </summary>
 
-### SW-05
-```
-config
-```
-### FIREWALL-
 ```
 config
 ```
