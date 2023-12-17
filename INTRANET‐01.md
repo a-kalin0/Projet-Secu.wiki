@@ -30,3 +30,12 @@ config
 ```
 
 </details>
+
+<details>
+<summary> FW-INTRA-02 </summary>
+
+```
+config
+```
+
+</details>
