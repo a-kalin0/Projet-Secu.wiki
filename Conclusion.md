@@ -1,38 +1,38 @@
-### Conclusion 
+# Conclusion 
 
 
 <details>
 <summary>Anthony IV</summary>
 
-- Travail réalisé : 
+- **Travail réalisé** : 
 
-- Conclusion personnelle : 
+- **Conclusion personnelle** : 
  
 </details>
 
 <details>
 <summary>Arthur Kalinowska</summary>
 
-- Travail réalisé : 
+- **Travail réalisé**: 
 
-- Conclusion personnelle : 
+- **Conclusion personnelle** : 
  
 </details>
 
 <details>
 <summary>Olivia Kinnen</summary>
 
-- Travail réalisé : Configuration DHCP Serveur + Firewall
+- **Travail réalisé** : Configuration DHCP Serveur + Firewall
 
-- Conclusion personnelle : 
+- **Conclusion personnelle** : 
  
 </details>
 
 <details>
 <summary>Tatiana Saragossi</summary>
 
-- Travail réalisé : 
+- **Travail réalisé** : 
 
-- Conclusion personnelle : 
+- **Conclusion personnelle** : 
  
 </details>
