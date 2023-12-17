@@ -1,51 +1,51 @@
-### Analyse des besoins du client
+# Analyse des besoins du client
 
-- Consultations Médicales Personnalisées : Une équipe de trois médecins généralistes travaille en collaboration pour répondre aux besoins des clients.
+- **Consultations Médicales Personnalisées** : Une équipe de trois médecins généralistes travaille en collaboration pour répondre aux besoins des clients.
 
-- Services d'Accueil et de Secrétariat Médical : Deux secrétaires médicales sont nécessaires pour répondre aux besoins des patients et assurer un fonctionnement efficace de l'établissement.
+- **Services d'Accueil et de Secrétariat Médical** : Deux secrétaires médicales sont nécessaires pour répondre aux besoins des patients et assurer un fonctionnement efficace de l'établissement.
 
-- Gestion Administrative Efficace : Les secrétaires médicales gèrent les tâches administratives, y compris la gestion des dossiers, la facturation et la coordination des rendez-vous.
+- **Gestion Administrative Efficace** : Les secrétaires médicales gèrent les tâches administratives, y compris la gestion des dossiers, la facturation et la coordination des rendez-vous.
 
-- Accès Facile en Ligne pour les Rendez-vous : Un site web sécurisé est disponible pour que les clients prennent rendez-vous.
+- **Accès Facile en Ligne pour les Rendez-vous** : Un site web sécurisé est disponible pour que les clients prennent rendez-vous.
 
-- Connectivité Internet : Un accès WiFi gratuit et sécurisé.
+- **Connectivité Internet** : Un accès WiFi gratuit et sécurisé.
 
-- Partage sécurisé des Dossiers Médicaux : Un système informatisé de gestion des dossiers médicaux permettant un accès sécurisé et à distance est requis pour que les médecins collaborent et communiquent efficacement.
+- **Partage sécurisé des Dossiers Médicaux** : Un système informatisé de gestion des dossiers médicaux permettant un accès sécurisé et à distance est requis pour que les médecins collaborent et communiquent efficacement.
 
-- Infrastructure Informatique Robuste : Les clients bénéficient indirectement d'une infrastructure informatique fiable, incluant un service de messagerie via Office 365, des serveurs pour l'intranet et l'extranet, ainsi qu'une authentification interne gérée par un Active Directory avec des services DHCP et DNS intégrés.
+- **Infrastructure Informatique Robuste** : Les clients bénéficient indirectement d'une infrastructure informatique fiable, incluant un service de messagerie via Office 365, des serveurs pour l'intranet et l'extranet, ainsi qu'une authentification interne gérée par un Active Directory avec des services DHCP et DNS intégrés.
 
-### Solution imaginée
+# Solution imaginée
 
-### Explications de la topologie
+# Explication de la topologie
 
-- Intranet_01 - Espace Opérationnel Médical et Administratif :
+- **INTRANET_01** - Espace Opérationnel Médical et Administratif :
 
-Le VLAN des médecins et celui du secrétariat dans l'Intranet_01 sont conçus pour garantir l'efficacité opérationnelle et la sécurité des données. Les postes de travail des médecins sont isolés pour préserver la confidentialité patient, tandis que le secrétariat dispose de son propre VLAN pour optimiser les tâches administratives.
+Le VLAN des médecins et celui du secrétariat dans l'INTRANET_01 sont conçus pour garantir l'efficacité opérationnelle et la sécurité des données. Les postes de travail des médecins sont isolés pour préserver la confidentialité patient, tandis que le secrétariat dispose de son propre VLAN pour optimiser les tâches administratives.
 
-- Intranet_02 - Cœur des Services Réseau :
+- **INTRANET_02** - Cœur des Services Réseau :
 
-L'Intranet_02 héberge le VLAN SERVER_INTRA, qui contient des serveurs critiques tels que l'Active Directory pour la gestion des identités, un serveur Web pour les applications internes, un serveur de fichiers et une base de données. Un pare-feu dédié assure la sécurité de ces services essentiels.
+L'INTRANET_02 héberge le VLAN SERVER_INTRA, qui contient des serveurs critiques tels que l'Active Directory pour la gestion des identités, un serveur Web pour les applications internes, un serveur de fichiers et une base de données. Un pare-feu dédié assure la sécurité de ces services essentiels.
 
-- DMZ_01 - Interface avec le Monde Extérieur :
+- **DMZ_01** - Interface avec le Monde Extérieur :
 
 La DMZ_01 offre un niveau de sécurité supplémentaire pour les services accessibles depuis Internet, tels que le WiFi pour les invités, le serveur Web et de messagerie. Elle agit comme un tampon entre l'Internet et le réseau interne, filtrant le trafic pour protéger les données sensibles.
 
-- DMZ_02 - Protection des Données Externes :
+- **DMZ_02** - Protection des Données Externes :
 
 La DMZ_02 est spécialement conçue pour sécuriser l'accès à la base de données externe, avec un pare-feu dédié pour contrôler le trafic entrant et sortant. Cette zone empêche les menaces directes contre le cœur du réseau interne et les données critiques.
 
-- VLAN WIFI_GUEST - Connectivité pour les Invités :
+- **VLAN WIFI_GUEST** - Connectivité pour les Invités :
 
 Le VLAN WIFI_GUEST est isolé pour fournir un accès Internet aux invités sans compromettre la sécurité du réseau interne. Cela permet à MediTech Belgica d'offrir un service important tout en maintenant un environnement réseau sécurisé.
 
-- VLAN Server et DB Extra - Redondance et Sécurité :
+- **VLAN SERVER_EXTRA et DB_EXTRA** - Redondance et Sécurité :
 
 Les VLANs SERVER_EXTRA et DB_EXTRA sont des mesures proactives pour la redondance et la sécurité. Ces réseaux supplémentaires offrent une flexibilité pour des services étendus et assurent que les systèmes critiques restent opérationnels même en cas de défaillance.
 
-### Méthodologie de travail 
+# Méthodologie de travail 
 
 Étant donné que ce quadri a été très chargé en termes de projets (5) sans parler de la recherche de stage et la préparation de nos TFE, nous avons pris du retard dans la réalisation du projet.
 
-Nous avons commencé par réfléchir à toute notre logique en termes de topologie du réseau tous ensemble à l’ephec la semaine qui précède la remise. Ensuite, nous avons configuré le réseau sur la VM dédié au projet dans gns3 en 1 weekend en tâchant de nous répartir les tâches. 
+Nous avons commencé par réfléchir à toute notre logique en termes de topologie du réseau tous ensemble à l’ephec la semaine qui précède la remise. Ensuite, nous avons configuré le réseau sur la VM dédiée au projet dans gns3 en 1 weekend en tâchant de nous répartir les tâches. 
 
-De plus, comme la vm ne nous permet pas de tous travailler dessus simultanément, une fois les tâches réparties nous avons travaillé dessus à tour de rôle.
+De plus, comme la vm ne nous permet pas de tous travailler dessus simultanément, une fois les tâches réparties nous avons travaillé dessus à tour de rôle en réunion via teams.
