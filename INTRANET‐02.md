@@ -1,7 +1,7 @@
 <details>
 <summary> VLAN SERVER_INTRA </summary>
 
-### SW
+### SW-02
 ```
 config
 ```
