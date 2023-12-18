@@ -17,10 +17,18 @@ int g1/0
 switchport trunk encapsulation dot1q
 sw mode trunk
 ```
-### AD
-```
-config
-```
+### AD (Windows Server 2022)
+
+* Nom du serveur : WindowsServer
+
+* adresse Ipv4 : 192.168.20.4
+
+* Rôles attribués : 
+  - Active Directory Domain Service
+  - DHCP Server
+  - DNS Server
+
+
 ### WEB SERVER
 ```
 config
