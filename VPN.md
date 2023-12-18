@@ -169,7 +169,7 @@ e1c164915a72ac607e2bc6e0d5ed9561
 </tls-auth>
 ```
 
-Pour se connecter au VPN :  
+Commande pour se connecter au VPN depuis le client :  
 
 ```
 openvpn --config /home/openvpn/config.ovpn
