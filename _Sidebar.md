@@ -21,5 +21,6 @@
 3. [Intranet-02](https://github.com/a-kalin0/Projet-Secu/wiki/INTRANET‐02)
 4. [DMZ-01](https://github.com/a-kalin0/Projet-Secu/wiki/DMZ‐01)
 5. [DMZ-02](https://github.com/a-kalin0/Projet-Secu/wiki/DMZ%E2%80%9002)
-6. [Autres](https://github.com/a-kalin0/Projet-Secu/wiki/Autres)
+6. [VPN](https://github.com/a-kalin0/Projet-Secu/wiki/VPN)
+7. [Autres](https://github.com/a-kalin0/Projet-Secu/wiki/Autres)
 
