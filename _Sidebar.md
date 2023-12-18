@@ -6,9 +6,9 @@
 
 1. [Introduction](https://github.com/a-kalin0/Projet-Secu/wiki/Introduction)
 2. [Analyse](https://github.com/a-kalin0/Projet-Secu/wiki/Analyse)  
-   2.1 [Topologie logique](https://github.com/a-kalin0/Projet-Secu/wiki/Topologie)  
-   2.2 [Schéma de flux](https://github.com/a-kalin0/Projet-Secu/wiki/Flux)  
-   2.3 [Sécurité à mettre en place](https://github.com/a-kalin0/Projet-Secu/wiki/Sécurité)  
+   2.1 [Topologie logique](https://github.com/a-kalin0/Projet-Secu/wiki/Analyse#topologie-logique)  
+   2.2 [Schéma de flux](https://github.com/a-kalin0/Projet-Secu/wiki/Analyse#schémas-de-flux)  
+   2.3 [Sécurité à mettre en place](https://github.com/a-kalin0/Projet-Secu/wiki/Analyse#sécurité-à-mettre-en-place)  
 3. [Limites du projet](https://github.com/a-kalin0/Projet-Secu/wiki/Limites)
 4. [Améliorations possibles](https://github.com/a-kalin0/Projet-Secu/wiki/Améliorations)
 5. [Conclusion](https://github.com/a-kalin0/Projet-Secu/wiki/Conclusion) 
