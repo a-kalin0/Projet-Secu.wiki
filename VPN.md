@@ -13,7 +13,9 @@ Dans le cadre de notre projet, nous utilisons un pare-feu en tant que serveur VP
 
 ## 2. Configuration :
 
-Configuration OpenVPN du client 
+<details>
+<summary>Configuration OpenVPN du client </summary>
+
 ```
 dev tun
 persist-tun
@@ -177,6 +179,8 @@ e1c164915a72ac607e2bc6e0d5ed9561
 -----END OpenVPN Static key V1-----
 </tls-auth>
 ```
+</details>
+
 
 Commande pour se connecter au VPN depuis le client :  
 
