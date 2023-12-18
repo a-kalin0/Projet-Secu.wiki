@@ -92,7 +92,7 @@ Explications : Le port 53 (connu pour le service DNS) est une des bases à confi
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/3593891d-e888-43f5-ae6c-eb7805effa50)
 
-Explications : 
+Explications : Attribue dynamiquement des adresses IP aux clients (Médecin et secrétariat)
 
 </details>
 
@@ -101,7 +101,7 @@ Explications :
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/728ed3d3-ce8d-47d9-b775-c0815c389f01)
 
-Explications : 
+Explications : Pour accéder aux pages Web et récupérer des informations.
 
 </details>
 
@@ -110,7 +110,7 @@ Explications :
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/6d04d3ba-4e00-4223-a54a-a0e39fc1b744)
 
-Explications : Les serveurs webs 
+Explications : La même chose que pour le port 80 mais de manière sécurisé
 
 </details>
 
