@@ -23,6 +23,7 @@
 
 <details>
 <summary>Cliquez ici</summary>
+
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/92320485/e5418d49-1aa8-4316-8012-ca31794a338b)
 
 </details>
@@ -32,6 +33,7 @@
 
 <details>
 <summary>Cliquez ici</summary>
+
 - **INTRANET_01** - Espace Opérationnel Médical et Administratif :
 
 Le VLAN des médecins et celui du secrétariat dans l'INTRANET_01 sont conçus pour garantir l'efficacité opérationnelle et la sécurité des données. Les postes de travail des médecins sont isolés pour préserver la confidentialité patient, tandis que le secrétariat dispose de son propre VLAN pour optimiser les tâches administratives.
