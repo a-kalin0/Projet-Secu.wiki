@@ -85,17 +85,45 @@ Les VLANs SERVER_EXTRA et DB_EXTRA sont des mesures proactives pour la redondanc
 
 <summary>Intranet 02</summary>
 
+### ACTIVE DIRECTORY
+
+### WEB SERVER 
+
+### DB 
+
+### FILE SERVER
+
+### SWITCH 
+
+### FIREWALL
+
 </details>
 
 <details>
 
 <summary>DMZ 01</summary>
 
+### WEB SERVER
+
+### FILE SERVER
+
+### WIFI
+
+### SWITCH
+
+### FIREWALL
+
 </details>
 
 <details>
 
 <summary>DMZ 02</summary>
+
+### DB
+
+### SWITCH
+
+### FIREWALL
 
 </details>
 
