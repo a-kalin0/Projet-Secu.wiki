@@ -30,9 +30,11 @@ sw mode trunk
 
 
 ### WEB SERVER
-```
-config
-```
+
+* **Redirection vers le protocole HTTPS** : la redirection permanente vers HTTPS garanti la sécurité des données, renforce la confiance des utilisateurs.
+
+* **Certificat SSL/TLS** : Générer un certificats SSL/TLS pour chiffrer les données transitant entre le serveur et les clients. Pour garantir la confidentialité des informations échangées.
+
 ### DB_INTRA
 ```
 config
