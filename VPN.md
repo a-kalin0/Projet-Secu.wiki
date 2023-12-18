@@ -14,6 +14,50 @@ Nous utilisons un pare-feu en tant que serveur VPN, car il permet d'assumer les 
 ## 2. Configuration
 
 <details>
+<summary> 
+Création du CA (Autorité de Certification) avec les paramètres suivant : 
+
+* Type de clé : RSA
+* Taille de clé : 4096 bits
+* Algorithme : SHA512
+* Durée de validité : 365 jours
+
+</summary>
+
+![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/9c1ba5a0-f25a-4061-a166-919245c9ae8e)
+
+![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/d84601c4-bb1c-48ba-8d50-74e506904a27)
+
+</details>
+
+<details>
+<summary> 
+Création d'un utilisateur qui a le certificat signé par le CA cité précédemment
+</summary>
+
+![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/5ffc218d-0ba7-4f60-bf3a-d330dee7d770)
+
+</details>
+
+<details>
+<summary> 
+Révocation de Certificats (CRL)
+</summary>
+
+![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/344cc351-bacf-4250-b88c-690d0e607eb2)
+
+</details>
+
+<details>
+<summary> 
+Installation du package 'openvpn-client-export' pour exporter une config .ovpn
+</summary>
+
+![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/9f6227e9-e8ca-41b1-924c-99d8ee146fe7)
+
+</details>
+
+<details>
 <summary>Configuration OpenVPN du client </summary>
 
 ```
@@ -181,9 +225,13 @@ e1c164915a72ac607e2bc6e0d5ed9561
 ```
 </details>
 
+## 3. Vérification du VPN
 
 Commande pour se connecter au VPN depuis le client :  
 
 ```
 openvpn --config /home/openvpn/config.ovpn
 ```
+
+Sur le pfsense, on peut voir qu'il y a bien un utilisateur qui est connecter sur le VPN
+![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/0dfbff98-1454-4744-a80d-2a9159ce6364)
