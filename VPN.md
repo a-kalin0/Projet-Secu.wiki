@@ -1,10 +1,19 @@
 ## 1. Choix du VPN : 
 
-Pour le VPN nous sommes partis sur OpenVPN
+Nous avons pris la décision d'utiliser OpenVPN en tant que VPN pour notre projet. Cela pour plusieurs raisons : 
+
+* **Autorité de Certification (CA) Intégrée** : OpenVPN intègre nativement la possibilité de configurer une Autorité de Certification (CA), renforçant l'authentification des utilisateurs et la gestion des certificats.
+
+* **Gestion des Utilisateurs intégrée** : La capacité d'OpenVPN à gérer les utilisateurs de manière centralisée contribue à renforcer la sécurité de l'accès au VPN.
+
+* **Liste de Révocation de Certificats (CRL)** : Il prend en charge la gestion des listes de révocation de certificats, permettant de révoquer rapidement les certificats compromis, renforçant ainsi la sécurité du système.
+
+Dans le cadre de notre projet, nous utilisons un pare-feu en tant que serveur VPN, car il permet d'assumer les rôles cités ci-dessus.
+
 
 ## 2. Configuration :
 
-Configuration du client VPN 
+Configuration OpenVPN du client 
 ```
 dev tun
 persist-tun
