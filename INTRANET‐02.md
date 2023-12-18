@@ -21,7 +21,7 @@ sw mode trunk
 
 * Nom du serveur : WindowsServer
 
-* Fuseau horaire : UTC (+01:00) Bruxelles, Copenhague, Madrid, Paris
+* Fuseau horaire : (UTC+01:00) Bruxelles, Copenhague, Madrid, Paris
 
 * adresse Ipv4 : 192.168.20.4
 
