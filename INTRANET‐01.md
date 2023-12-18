@@ -17,6 +17,7 @@ int g0/0
 switchport trunck encapsulation dot1q
 sw mo trunk
 sw trunk allowed vlan 30
+
 ```
 ### MED-01
 ```
