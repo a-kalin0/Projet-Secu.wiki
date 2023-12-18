@@ -25,8 +25,8 @@ sw mode trunk
 
 * Rôles attribués : 
   - Active Directory Domain Service
-  - DHCP Server
-  - DNS Server
+  - DHCP
+  - DNS
 
 
 ### WEB SERVER
