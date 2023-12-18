@@ -1,4 +1,4 @@
-## 1. Choix du VPN : 
+## 1. Choix du VPN
 
 Nous avons pris la décision d'utiliser OpenVPN en tant que VPN pour notre projet. Cela pour plusieurs raisons : 
 
@@ -11,7 +11,7 @@ Nous avons pris la décision d'utiliser OpenVPN en tant que VPN pour notre proje
 Nous utilisons un pare-feu en tant que serveur VPN, car il permet d'assumer les rôles cités ci-dessus.
 
 
-## 2. Configuration :
+## 2. Configuration
 
 <details>
 <summary>Configuration OpenVPN du client </summary>
