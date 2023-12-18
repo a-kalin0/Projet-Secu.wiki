@@ -1,5 +1,8 @@
 # Analyse des besoins du client
 
+<details>
+<summary>Cliquez ici</summary>
+
 - **Consultations Médicales Personnalisées** : Une équipe de trois médecins généralistes travaille en collaboration pour répondre aux besoins des clients.
 
 - **Services d'Accueil et de Secrétariat Médical** : Deux secrétaires médicales sont nécessaires pour répondre aux besoins des patients et assurer un fonctionnement efficace de l'établissement.
@@ -14,13 +17,21 @@
 
 - **Infrastructure Informatique Robuste** : Les clients bénéficient indirectement d'une infrastructure informatique fiable, incluant un service de messagerie via Office 365, des serveurs pour l'intranet et l'extranet, ainsi qu'une authentification interne gérée par un Active Directory avec des services DHCP et DNS intégrés.
 
+</details>
+
 # Topologie Logique
 
+<details>
+<summary>Cliquez ici</summary>
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/92320485/e5418d49-1aa8-4316-8012-ca31794a338b)
 
+</details>
 
 # Explication de la topologie
 
+
+<details>
+<summary>Cliquez ici</summary>
 - **INTRANET_01** - Espace Opérationnel Médical et Administratif :
 
 Le VLAN des médecins et celui du secrétariat dans l'INTRANET_01 sont conçus pour garantir l'efficacité opérationnelle et la sécurité des données. Les postes de travail des médecins sont isolés pour préserver la confidentialité patient, tandis que le secrétariat dispose de son propre VLAN pour optimiser les tâches administratives.
@@ -44,6 +55,37 @@ Le VLAN WIFI_GUEST est isolé pour fournir un accès Internet aux invités sans 
 - **VLAN SERVER_EXTRA et DB_EXTRA** - Redondance et Sécurité :
 
 Les VLANs SERVER_EXTRA et DB_EXTRA sont des mesures proactives pour la redondance et la sécurité. Ces réseaux supplémentaires offrent une flexibilité pour des services étendus et assurent que les systèmes critiques restent opérationnels même en cas de défaillance.
+
+</details>
+
+# Schéma de flux 
+
+# Sécurité à mettre en place 
+
+<details>
+
+<summary>Intranet 01</summary>
+
+</details>
+
+<details>
+
+<summary>Intranet 02</summary>
+
+</details>
+
+<details>
+
+<summary>DMZ 01</summary>
+
+</details>
+
+<details>
+
+<summary>DMZ 02</summary>
+
+</details>
+
 
 # Méthodologie de travail 
 
