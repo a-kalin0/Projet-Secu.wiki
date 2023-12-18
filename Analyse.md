@@ -85,7 +85,8 @@ Les VLANs SERVER_EXTRA et DB_EXTRA sont des mesures proactives pour la redondanc
 
 # Méthodologie de travail 
 
-Étant donné que ce quadri a été très chargé en termes de projets (5) sans parler de la recherche de stage et la préparation de nos TFE, nous avons pris du retard dans la réalisation du projet.
+
+Étant donné que ce quadri a été très chargé en termes de projets (5) sans parler de la recherche de stage et la préparation de nos TFE, nous avons pris trop de retard dans la réalisation du projet.
 
 Nous avons commencé par réfléchir à toute notre logique en termes de topologie du réseau tous ensemble à l’ephec la semaine qui précède la remise. Ensuite, nous avons configuré le réseau sur la VM dédiée au projet dans gns3 en 1 weekend en tâchant de nous répartir les tâches. 
 
