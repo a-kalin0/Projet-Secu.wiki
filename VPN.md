@@ -26,7 +26,7 @@ auth SHA512
 tls-client
 client
 resolv-retry infinite
-remote 10.0.1.2 1194 udp4
+remote 192.168.122.81 1194 udp4
 nobind
 verify-x509-name "VPN Server Certificate" name
 auth-user-pass
