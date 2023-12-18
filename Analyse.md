@@ -58,7 +58,65 @@ Les VLANs SERVER_EXTRA et DB_EXTRA sont des mesures proactives pour la redondanc
 
 <details>
 
-<summary>Cliquez ici</summary>
+<summary>Voir les différents schémas</summary>
+
+<details>
+<summary>ICMP REQUEST</summary>
+
+Explications : 
+
+</details>
+
+<details>
+<summary>PORT 22 : SSH</summary>
+
+Explications : 
+
+</details>
+
+<details>
+<summary>PORT 53 : DNS</summary>
+
+Explications : 
+
+</details>
+
+<details>
+<summary>PORT 67 : DHCP</summary>
+
+Explications : 
+
+</details>
+
+<details>
+<summary>PORT 80 : HTTP</summary>
+
+Explications : 
+
+</details>
+
+<details>
+<summary>PORT 443 : HTTPS</summary>
+
+Explications : 
+
+</details>
+
+<details>
+<summary>PORT 1196 : VPN</summary>
+
+Explications : 
+
+</details>
+
+<details>
+<summary>PORT 3306 : DB</summary>
+
+Explications : 
+
+</details>
+
+
 
 </details>
 
