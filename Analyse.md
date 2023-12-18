@@ -56,6 +56,12 @@ Les VLANs SERVER_EXTRA et DB_EXTRA sont des mesures proactives pour la redondanc
 
 # Schéma de flux 
 
+<details>
+
+<summary>Cliquez ici</summary>
+
+</details>
+
 # Sécurité à mettre en place 
 
 <details>
