@@ -68,6 +68,17 @@ Les VLANs SERVER_EXTRA et DB_EXTRA sont des mesures proactives pour la redondanc
 
 <summary>Intranet 01</summary>
 
+### VLAN MÉDECIN
+
+
+
+### VLAN SECRÉTAIRE
+
+
+### SWITCH 
+
+### FIREWALL
+
 </details>
 
 <details>
