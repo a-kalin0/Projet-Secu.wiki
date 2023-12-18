@@ -8,7 +8,7 @@ Nous avons pris la décision d'utiliser OpenVPN en tant que VPN pour notre proje
 
 * **Liste de Révocation de Certificats (CRL)** : Il prend en charge la gestion des listes de révocation de certificats, permettant de révoquer rapidement les certificats compromis, renforçant ainsi la sécurité du système.
 
-Dans le cadre de notre projet, nous utilisons un pare-feu en tant que serveur VPN, car il permet d'assumer les rôles cités ci-dessus.
+Nous utilisons un pare-feu en tant que serveur VPN, car il permet d'assumer les rôles cités ci-dessus.
 
 
 ## 2. Configuration :
