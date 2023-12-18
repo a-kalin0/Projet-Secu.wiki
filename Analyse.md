@@ -63,12 +63,16 @@ Les VLANs SERVER_EXTRA et DB_EXTRA sont des mesures proactives pour la redondanc
 <details>
 <summary>ICMP REQUEST</summary>
 
+![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/a2e292fd-9d3d-40bc-a591-f7b235f04839)
+
 Explications : 
 
 </details>
 
 <details>
 <summary>PORT 22 : SSH</summary>
+
+![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/f46fd6e6-0b61-424d-99cf-19b364667119)
 
 Explications : 
 
@@ -77,12 +81,16 @@ Explications :
 <details>
 <summary>PORT 53 : DNS</summary>
 
+![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/6c5c0c54-3fcf-434b-9bab-0ec3250f70ef)
+
 Explications : 
 
 </details>
 
 <details>
 <summary>PORT 67 : DHCP</summary>
+
+![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/3593891d-e888-43f5-ae6c-eb7805effa50)
 
 Explications : 
 
@@ -91,12 +99,16 @@ Explications :
 <details>
 <summary>PORT 80 : HTTP</summary>
 
+![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/728ed3d3-ce8d-47d9-b775-c0815c389f01)
+
 Explications : 
 
 </details>
 
 <details>
 <summary>PORT 443 : HTTPS</summary>
+
+![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/6d04d3ba-4e00-4223-a54a-a0e39fc1b744)
 
 Explications : 
 
@@ -112,82 +124,20 @@ Explications :
 <details>
 <summary>PORT 3306 : DB</summary>
 
+![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/2131f07c-ebf6-45af-952a-7f32413ca34c)
+
 Explications : 
 
 </details>
 
+<details>
+<summary>Tout ce qui sera bloqué</summary>
 
+![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/2093b9e5-3742-4d3b-9501-25991ac52d74)
+
+Explications : 
 
 </details>
-
-# Sécurité à mettre en place 
-
-<details>
-
-<summary>Intranet 01</summary>
-
-### VLAN MÉDECIN
-
-
-
-### VLAN SECRÉTAIRE
-
-
-### SWITCH 
-
-### FIREWALL
-
-</details>
-
-<details>
-
-<summary>Intranet 02</summary>
-
-### ACTIVE DIRECTORY
-
-**Serveur Windows Server 2022**
-
-### WEB SERVER 
-
-* **Redirection vers le protocole HTTPS** : la redirection permanente vers HTTPS garanti la sécurité des données, renforce la confiance des utilisateurs.
-
-* **Certificat SSL/TLS** : Générer un certificats SSL/TLS pour chiffrer les données transitant entre le serveur et les clients. Pour garantir la confidentialité des informations échangées.
-
-### DB 
-
-### FILE SERVER
-
-### SWITCH 
-
-### FIREWALL
-
-</details>
-
-<details>
-
-<summary>DMZ 01</summary>
-
-### WEB SERVER
-
-### FILE SERVER
-
-### WIFI
-
-### SWITCH
-
-### FIREWALL
-
-</details>
-
-<details>
-
-<summary>DMZ 02</summary>
-
-### DB
-
-### SWITCH
-
-### FIREWALL
 
 </details>
 
