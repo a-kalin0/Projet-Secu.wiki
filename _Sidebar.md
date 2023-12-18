@@ -12,7 +12,7 @@
    2.4 [Schéma de flux](https://github.com/a-kalin0/Projet-Secu/wiki/Analyse#schémas-de-flux)  
    2.5 [Explications](https://github.com/a-kalin0/Projet-Secu/wiki/Analyse#schémas-de-flux)  
    2.6 [Sécurité à mettre en place](https://github.com/a-kalin0/Projet-Secu/wiki/Analyse#sécurité-à-mettre-en-place)  
-   2.7 [Méthodologie de travail]()
+   2.7 [Méthodologie de travail](https://github.com/a-kalin0/Projet-Secu/wiki/Analyse#méthodologie-de-travail)
 3. [Limites du projet](https://github.com/a-kalin0/Projet-Secu/wiki/Limites)
 4. [Améliorations possibles](https://github.com/a-kalin0/Projet-Secu/wiki/Améliorations)
 5. [Conclusion](https://github.com/a-kalin0/Projet-Secu/wiki/Conclusion) 
