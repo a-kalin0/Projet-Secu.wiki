@@ -30,6 +30,9 @@ sw mode trunk
   - DHCP
   - DNS
 
+* DHCP : 2 pools créés :
+   - 192.168.30.0 (pour les médecins)
+   - 192.168.40.0 (pour les secrétariat)
 
 ### WEB SERVER
 
