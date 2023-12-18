@@ -72,9 +72,9 @@ Explications :
 <details>
 <summary>PORT 22 : SSH</summary>
 
-![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/f46fd6e6-0b61-424d-99cf-19b364667119)
+![image](https://github.com/a-kalin0/Projet-Secu/assets/114411228/e6557818-9f71-4dd9-ac9d-ea1ac59dbb7c)
 
-Explications : 
+Explications : Pour le partage de fichiers et une connexion sécurisée, le protocole ssh est une référence dans son milieu.  
 
 </details>
 
@@ -83,7 +83,7 @@ Explications :
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/6c5c0c54-3fcf-434b-9bab-0ec3250f70ef)
 
-Explications : 
+Explications : Le port 53 (connu pour le service DNS) est une des bases à configurer au niveau des pfsenses.
 
 </details>
 
@@ -110,7 +110,7 @@ Explications :
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/6d04d3ba-4e00-4223-a54a-a0e39fc1b744)
 
-Explications : 
+Explications : Les serveurs webs 
 
 </details>
 
@@ -126,7 +126,7 @@ Explications :
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/2131f07c-ebf6-45af-952a-7f32413ca34c)
 
-Explications : 
+Explications : Les serveurs webs 
 
 </details>
 
@@ -135,7 +135,7 @@ Explications :
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/2093b9e5-3742-4d3b-9501-25991ac52d74)
 
-Explications : 
+Explications : Tout ce qui est requête ping extérieure, etc... sera bloqué
 
 </details>
 
