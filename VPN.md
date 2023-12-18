@@ -28,6 +28,8 @@ Création du CA (Autorité de Certification) avec les paramètres suivant :
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/d84601c4-bb1c-48ba-8d50-74e506904a27)
 
+Le CA a donc générer 2 certificats qui va permette au serveur et au client d'être signé par ce CA
+
 </details>
 
 <details>
