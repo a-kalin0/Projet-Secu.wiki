@@ -26,13 +26,7 @@
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/92320485/e5418d49-1aa8-4316-8012-ca31794a338b)
 
-</details>
-
-# Explication de la topologie
-
-
-<details>
-<summary>Cliquez ici</summary>
+### Explication de la topologie
 
 - **INTRANET_01** - Espace Opérationnel Médical et Administratif :
 
