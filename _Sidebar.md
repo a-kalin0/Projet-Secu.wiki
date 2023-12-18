@@ -6,7 +6,7 @@
 
 1. [Introduction](https://github.com/a-kalin0/Projet-Secu/wiki/Introduction)
 2. [Analyse](https://github.com/a-kalin0/Projet-Secu/wiki/Analyse)  
-   2.1 [Besoins clients](https://github.com/a-kalin0/Projet-Secu/wiki/Analyse#)  
+   2.1 [Besoins clients](https://github.com/a-kalin0/Projet-Secu/wiki/Analyse#analyse-des-besoins-du-client)  
    2.2 [Topologie logique](https://github.com/a-kalin0/Projet-Secu/wiki/Analyse#topologie-logique)  
    2.3 [Explications](https://github.com/a-kalin0/Projet-Secu/wiki/Analyse#topologie-logique)  
    2.4 [Schéma de flux](https://github.com/a-kalin0/Projet-Secu/wiki/Analyse#schémas-de-flux)  
