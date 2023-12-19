@@ -65,7 +65,7 @@ Les VLANs SERVER_EXTRA et DB_EXTRA sont des mesures proactives pour la redondanc
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/a2e292fd-9d3d-40bc-a591-f7b235f04839)
 
-Explications : 
+Explications : Tout ce qui est requête ping vers 1.1.1.1 ou 8.8.8.8 afin qu'on puisse tester le routage de nos devices.
 
 </details>
 
@@ -83,7 +83,7 @@ Explications : Pour le partage de fichiers et une connexion sécurisée, le prot
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/6c5c0c54-3fcf-434b-9bab-0ec3250f70ef)
 
-Explications : Le port 53 (connu pour le service DNS) est une des bases à configurer au niveau des pfsenses.
+Explications : Le port 53 (connu pour le service DNS) est une des bases à configurer au niveau des pfsenses. 
 
 </details>
 
@@ -92,7 +92,7 @@ Explications : Le port 53 (connu pour le service DNS) est une des bases à confi
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/3593891d-e888-43f5-ae6c-eb7805effa50)
 
-Explications : Attribue dynamiquement des adresses IP aux clients (Médecin et secrétariat)
+Explications : Attribue dynamiquement des adresses IP aux clients (Médecin et secrétariat).
 
 </details>
 
@@ -101,7 +101,7 @@ Explications : Attribue dynamiquement des adresses IP aux clients (Médecin et s
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/728ed3d3-ce8d-47d9-b775-c0815c389f01)
 
-Explications : Pour accéder aux pages Web et récupérer des informations.
+Explications : Pour accéder aux pages Web de l'intranet et récupérer des informations.
 
 </details>
 
@@ -110,14 +110,14 @@ Explications : Pour accéder aux pages Web et récupérer des informations.
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/6d04d3ba-4e00-4223-a54a-a0e39fc1b744)
 
-Explications : La même chose que pour le port 80 mais de manière sécurisé
+Explications : La même chose que pour le port 80 mais de manière sécurisé sur internet. 
 
 </details>
 
 <details>
 <summary>PORT 1196 : VPN</summary>
 
-Explications : 
+Explications : Pour le client VPN et la consultation sécurisée des dossiers médicaux
 
 </details>
 
@@ -126,7 +126,7 @@ Explications :
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/2131f07c-ebf6-45af-952a-7f32413ca34c)
 
-Explications : Les serveurs webs 
+Explications : Les serveurs webs récupèrent des données grâce à la base de données. 
 
 </details>
 
