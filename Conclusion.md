@@ -4,10 +4,10 @@
 <details>
 <summary>Anthony IV</summary>
 
-- **Travail réalisé** : 
+- **Travail réalisé** : VPN 
 
 - **Conclusion personnelle** : 
- 
+
 </details>
 
 <details>
@@ -22,7 +22,7 @@
 <details>
 <summary>Olivia Kinnen</summary>
 
-- **Travail réalisé** : Configuration DHCP Serveur + Firewall
+- **Travail réalisé** : Configuration AD  + Firewall + Routage + Règles
 
 - **Conclusion personnelle** : 
  
