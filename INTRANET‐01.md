@@ -67,6 +67,7 @@ sw trunk allowed vlan 40
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/71372332/1ee65263-c828-46e2-9838-08d2b41ebcdf)
 
 **Relai DHCP**
+
 Nous avons paramétrer un relai DHCP afin que le FW puisse relayer les requêtes DHCP des clients à l'Active Directory (qui est notre serveur DHCP et DNS).
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/71372332/4165a602-87f4-4bfc-9875-e9e68b7d7bbb)
 
