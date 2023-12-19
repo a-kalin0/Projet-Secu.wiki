@@ -6,7 +6,7 @@
 
 - **Travail réalisé** : VPN 
 
-- **Conclusion personnelle** : 
+- **Conclusion personnelle** : On s’est mis beaucoup trop tard à mettre en place les services sur GNS3 ce qui implique qu’on n'a pas réussi à implémenter tous les services avec les règles. On a surtout pris beaucoup de temps à réfléchir à l’infrastructure de notre réseau.
 
 </details>
 
@@ -24,7 +24,8 @@
 
 - **Travail réalisé** : Configuration AD  + Firewall + Routage + Règles
 
-- **Conclusion personnelle** : 
+- **Conclusion personnelle** : La difficulté pour moi a été de commencer le projet, on a mis beaucoup de temps à se mettre d’accord sur le schéma et on s’est mis à la pratique beaucoup trop tardivement. Ce manque de temps nous a empêché de mettre en place tous les services ainsi que les règles nécessaires.
+
  
 </details>
 
@@ -33,6 +34,6 @@
 
 - **Travail réalisé** : 
 
-- **Conclusion personnelle** : 
+- **Conclusion personnelle** : Ce projet m'a vraiment permis de mieux comprendre comment protéger une infrastructure en pratique et à faire marcher tous les différents services ensemble de manière réaliste.
  
 </details>
