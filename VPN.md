@@ -27,7 +27,7 @@ Et en utilisant le port 1194
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/9c1ba5a0-f25a-4061-a166-919245c9ae8e)
 
-Donc grâce au CA créer précédemment, on va pouvoir créer un certificat pour le serveur et le client qui sont signés par le CA
+Donc grâce au CA créer précédemment, on peut créer un certificat pour le serveur et le client qui sont signés par le CA
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/d84601c4-bb1c-48ba-8d50-74e506904a27)
 
