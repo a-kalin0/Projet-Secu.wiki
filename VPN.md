@@ -53,7 +53,7 @@ Création d'un utilisateur qui utilise le certificat du client
 
 <details>
 <summary> 
-Révocation de Certificats (CRL)
+Création du Révocation de Certificats (CRL)
 </summary>
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/344cc351-bacf-4250-b88c-690d0e607eb2)
