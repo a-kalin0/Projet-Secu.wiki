@@ -83,7 +83,7 @@ Explications : Afin de permettre un partage sécurisée des fichiers des patient
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/6c5c0c54-3fcf-434b-9bab-0ec3250f70ef)
 
-Explications : Le port 53 (connu pour le service DNS) est une des bases à configurer au niveau des pfsenses. 
+Explications : Afin de permettre aux pcs des médecins et des secrétaires d'avoir accès à internet et à www.google.com (exemple), le port 53 doit être configuré de sorte à ce que l'AD puisse joindre l'intranet et faire de la résolution DNS.
 
 </details>
 
