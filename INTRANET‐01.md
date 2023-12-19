@@ -68,8 +68,14 @@ config
 <details>
 <summary> FW-INTRA-02 </summary>
 
-```
-config
-```
+**Les interfaces** 
+![image](https://github.com/a-kalin0/Projet-Secu/assets/71372332/2cca48f8-e18f-4c3c-b92c-aae20631dbf7)
+**Le routage**
+![image](https://github.com/a-kalin0/Projet-Secu/assets/71372332/cf6f6c19-4a9a-4c7d-97c8-71bb952bcb14)
+![image](https://github.com/a-kalin0/Projet-Secu/assets/71372332/90ce3d38-80af-4d5a-9db7-4f62880ef594)
+**La NAT**
+![image](https://github.com/a-kalin0/Projet-Secu/assets/71372332/8207e915-4073-4404-b316-595ae51a3839)
+
+
 
 </details>
