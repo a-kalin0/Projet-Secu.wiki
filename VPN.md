@@ -22,6 +22,7 @@ Création du CA (Autorité de Certification) avec les paramètres suivant :
 * Algorithme : SHA512
 * Durée de validité : 365 jours
 
+Et en utilisant le port 1194
 </summary>
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/9c1ba5a0-f25a-4061-a166-919245c9ae8e)
