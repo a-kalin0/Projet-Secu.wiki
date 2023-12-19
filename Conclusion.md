@@ -4,7 +4,7 @@
 <details>
 <summary>Anthony IV</summary>
 
-- **Travail réalisé** : VPN 
+- **Travail réalisé** : VPN + Paramétrage Firewall
 
 - **Conclusion personnelle** : On s’est mis beaucoup trop tard à mettre en place les services sur GNS3 ce qui implique qu’on n'a pas réussi à implémenter tous les services avec les règles. On a surtout pris beaucoup de temps à réfléchir à l’infrastructure de notre réseau.
 
@@ -32,7 +32,7 @@
 <details>
 <summary>Tatiana Saragossi</summary>
 
-- **Travail réalisé** : 
+- **Travail réalisé** : DHCP + NAT + Firewall + Règles
 
 - **Conclusion personnelle** : Ce projet m'a vraiment permis de mieux comprendre comment protéger une infrastructure en pratique et à faire marcher tous les différents services ensemble de manière réaliste.
  
