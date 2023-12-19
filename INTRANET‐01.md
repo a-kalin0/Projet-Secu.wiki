@@ -53,15 +53,6 @@ switchport trunck encapsulation dot1q
 sw mo trunk
 sw trunk allowed vlan 40
 ```
-### SEC-01
-```
-config
-```
-
-### SEC-02
-```
-config
-```
 
 </details>
 
