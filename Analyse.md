@@ -74,7 +74,7 @@ Explications : Tout ce qui est requête ping vers 1.1.1.1 ou 8.8.8.8 afin qu'on 
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114411228/e6557818-9f71-4dd9-ac9d-ea1ac59dbb7c)
 
-Explications : Pour le partage de fichiers et une connexion sécurisée, le protocole ssh est une référence dans son milieu.  
+Explications : Afin de permettre un partage sécurisée des fichiers des patients, le port 22 doit être configuré au niveau des file servers afin que les médecins/secrétaires puissent accéder au file server interne. De plus, il faut aussi le configurer sur le file server externe afin que les clients externes puissent y accéder. 
 
 </details>
 
@@ -92,7 +92,7 @@ Explications : Le port 53 (connu pour le service DNS) est une des bases à confi
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/3593891d-e888-43f5-ae6c-eb7805effa50)
 
-Explications : Attribue dynamiquement des adresses IP aux clients (Médecin et secrétariat).
+Explications : Afin que les pcs des médecins et des secrétaires puissent recevoir des adresses ips de manière dynamique, le port 67 (DHCP) doit être configuré de sorte à ce que l'Active Directory puisse joindre l'intranet. 
 
 </details>
 
@@ -101,7 +101,7 @@ Explications : Attribue dynamiquement des adresses IP aux clients (Médecin et s
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/728ed3d3-ce8d-47d9-b775-c0815c389f01)
 
-Explications : Pour accéder aux pages Web de l'intranet et récupérer des informations.
+Explications : Afin que les clients DHCP puissent accéder à la page www.meditechbelgica.be, le port 80 (HTTP) doit être configuré de sorte à ce que les clients puissent joindre le serveur web interne.
 
 </details>
 
@@ -110,14 +110,14 @@ Explications : Pour accéder aux pages Web de l'intranet et récupérer des info
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/6d04d3ba-4e00-4223-a54a-a0e39fc1b744)
 
-Explications : La même chose que pour le port 80 mais de manière sécurisé sur internet. 
+Explications : Afin que les clients extérieurs, les médecins et les secrétaires puissent se connecter à www.meditechbelgica.be de manière sécurisée, le port 443 doit être configuré de sorte à ce que Internet puisse joindre le serveur web externe et rien d'autre. De plus, le port doit être aussi configuré sur le serveur web interne afin que les internes puissent le joindre. 
 
 </details>
 
 <details>
 <summary>PORT 1196 : VPN</summary>
 
-Explications : Pour le client VPN et la consultation sécurisée des dossiers médicaux
+Explications : Afin de permettre un accès sécurisée à distance aux dossiers médicaux, le port 1196 doit être configuré au niveau du VPN afin qu'un client puisse s'y connecter.
 
 </details>
 
@@ -126,7 +126,7 @@ Explications : Pour le client VPN et la consultation sécurisée des dossiers m�
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/2131f07c-ebf6-45af-952a-7f32413ca34c)
 
-Explications : Les serveurs webs récupèrent des données grâce à la base de données. 
+Explications : Afin qu'on puisse retrouver des données sur le site www.meditechbelgica.be, le port 3306 doit être configuré sur la db externe afin que le serveur web externe puisse la joindre et sur la db interne afin que le serveur web interne puisse la joindre.
 
 </details>
 
