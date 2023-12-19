@@ -27,15 +27,24 @@ Et en utilisant le port 1194
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/9c1ba5a0-f25a-4061-a166-919245c9ae8e)
 
+Donc grâce au CA créer précédemment, on va pouvoir créer un certificat pour le serveur et le client qui sont signés par le CA
+
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/d84601c4-bb1c-48ba-8d50-74e506904a27)
 
-Le CA a donc générer 2 certificats qui va permette au serveur et au client d'être signé par ce CA
+</details>
+
+<details>
+<summary>
+Création du serveur qui utilise le certificat du serveur
+</summary>
+
+![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/32f2b950-cca9-48cd-98d7-386e23669652)
 
 </details>
 
 <details>
 <summary> 
-Création d'un utilisateur qui a le certificat signé par le CA cité précédemment
+Création d'un utilisateur qui utilise le certificat du client
 </summary>
 
 ![image](https://github.com/a-kalin0/Projet-Secu/assets/114412816/5ffc218d-0ba7-4f60-bf3a-d330dee7d770)
