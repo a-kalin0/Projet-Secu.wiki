@@ -57,16 +57,17 @@ sw trunk allowed vlan 40
 </details>
 
 <details>
-<summary> FW-INTRA-02 </summary>
+<summary> FW-INTRA-01 </summary>
 
 **Les interfaces** 
-![image](https://github.com/a-kalin0/Projet-Secu/assets/71372332/2cca48f8-e18f-4c3c-b92c-aae20631dbf7)
+![image](https://github.com/a-kalin0/Projet-Secu/assets/71372332/043b46e8-a870-4eff-b5be-fd6c578bb5e1)
+
 **Le routage**
-![image](https://github.com/a-kalin0/Projet-Secu/assets/71372332/cf6f6c19-4a9a-4c7d-97c8-71bb952bcb14)
-![image](https://github.com/a-kalin0/Projet-Secu/assets/71372332/90ce3d38-80af-4d5a-9db7-4f62880ef594)
-**La NAT**
-![image](https://github.com/a-kalin0/Projet-Secu/assets/71372332/8207e915-4073-4404-b316-595ae51a3839)
+![image](https://github.com/a-kalin0/Projet-Secu/assets/71372332/77d30cd4-e5ba-46a1-b7f2-8f3dfbe25548)
+![image](https://github.com/a-kalin0/Projet-Secu/assets/71372332/1ee65263-c828-46e2-9838-08d2b41ebcdf)
 
-
+**Relai DHCP**
+Nous avons paramétrer un relai DHCP afin que le FW puisse relayer les requêtes DHCP des clients à l'Active Directory (qui est notre serveur DHCP et DNS).
+![image](https://github.com/a-kalin0/Projet-Secu/assets/71372332/4165a602-87f4-4bfc-9875-e9e68b7d7bbb)
 
 </details>
