@@ -86,6 +86,7 @@ config
 
 </details>
 **Config XLM FW-intra-02**
+
 <?xml version="1.0"?>
 <pfsense>
 	<version>23.3</version>
